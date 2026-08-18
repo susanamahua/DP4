@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sport Commentary | D.OTIENO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body { background: var(--color-bg-primary); color: var(--color-text-primary); }
+    
+    .commentary-hero {
+      background: linear-gradient(135deg, var(--color-accent) 0%, #6a1630 100%);
+      color: white;
+      padding: 4rem 0;
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    
+    .commentary-hero h1 {
+      color: white;
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    
+    .commentary-hero p {
+      font-size: 1.1rem;
+      opacity: 0.95;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    
+    .featured-commentary {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      margin-bottom: 4rem;
+    }
+    
+    .featured-commentary-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+    
+    .featured-commentary-video {
+      width: 100%;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    
+    .featured-commentary-content {
+      padding: 2.5rem;
+    }
+    
+    .featured-commentary-content h2 {
+      color: var(--color-accent);
+      font-size: 1.3rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 1rem;
+    }
+    
+    .featured-commentary-content h1 {
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+    }
+    
+    .featured-commentary-content p {
+      color: var(--color-text-secondary);
+      margin-bottom: 2rem;
+      line-height: 1.8;
+    }
+    
+    .commentary-meta {
+      display: flex;
+      gap: 3rem;
+      margin-bottom: 2rem;
+    }
+    
+    .commentary-meta-item strong {
+      display: block;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      color: var(--color-accent);
+      margin-bottom: 0.5rem;
+    }
+    
+    .commentary-grid-title {
+      font-size: 2rem;
+      margin-bottom: 3rem;
+      text-align: center;
+    }
+    
+    .commentary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2rem;
+      margin-bottom: 4rem;
+    }
+    
+    .commentary-card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      transition: all var(--transition-medium);
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .commentary-card:hover {
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-8px);
+    }
+    
+    .commentary-card-video {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      background: #000;
+    }
+    
+    .commentary-card-content {
+      padding: 1.5rem;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .commentary-card-category {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--color-accent);
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+    
+    .commentary-card-title {
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+      flex-grow: 1;
+    }
+    
+    .commentary-card-meta {
+      display: flex;
+      gap: 1.5rem;
+      margin-bottom: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border-color);
+      font-size: 0.9rem;
+      color: var(--color-text-secondary);
+    }
+    
+    .commentary-card-link {
+      display: inline-flex;
+      align-items: center;
+      color: var(--color-accent);
+      font-weight: 600;
+      text-decoration: none;
+      transition: all var(--transition-fast);
+    }
+    
+    .commentary-card-link:hover {
+      gap: 0.5rem;
+    }
+    
+    .commentary-card-link::after {
+      content: '→';
+      margin-left: 0.5rem;
+      transition: transform var(--transition-fast);
+    }
+    
+    .commentary-card-link:hover::after {
+      transform: translateX(4px);
+    }
+    
+    .back-link {
+      margin-top: 2rem;
+    }
+    
+    @media (max-width: 900px) {
+      .featured-commentary-layout {
+        grid-template-columns: 1fr;
+      }
+      .featured-commentary-content {
+        padding: 2rem;
+      }
+      .commentary-meta {
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+      .commentary-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">D.<span>OTIENO</span></a>
+      <nav class="nav-links">
+        <a href="index.html#about">About</a>
+        <a href="index.html#portfolio">Portfolio</a>
+        <a href="index.html#featured">Featured</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section-padding commentary-wrapper">
+    <div class="container">
+      <div class="commentary-card">
+        <div>
+          <video class="commentary-video" controls autoplay muted playsinline>
+            <source src="wcf1.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="commentary-content">
+          <div class="publication-logo">Sport Commentary</div>
+          <h1 class="commentary-title">Live Commentary Segment</h1>
+          <p class="commentary-excerpt">An engaging sports commentary piece capturing the energy of the match with expert analysis and audience interaction.</p>
+          <div class="commentary-meta">
+            <div class="commentary-meta-item">
+              <strong>Format</strong>
+              <span>Video Commentary</span>
+            </div>
+            <div class="commentary-meta-item">
+              <strong>Role</strong>
+              <span>Commentator</span>
+            </div>
+          </div>
+          <div class="back-link">
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="commentary-card" style="margin-top: 2rem;">
+        <div>
+          <video class="commentary-video" controls autoplay muted playsinline>
+            <source src="barca.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+         <div class="commentary-card" style="margin-top: 2rem;">
+        <div>
+          <video class="commentary-video" controls autoplay muted playsinline>
+            <source src="commentary.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="commentary-content">
+          <div class="publication-logo">Extended Commentary</div>
+          <h1 class="commentary-title">Match Day Recap</h1>
+          <p class="commentary-excerpt">A second commentary video highlighting additional features, audience reactions, and post-match insights.</p>
+          <div class="commentary-meta">
+            <div class="commentary-meta-item">
+              <strong>Format</strong>
+              <span>Recap Video</span>
+            </div>
+            <div class="commentary-meta-item">
+              <strong>Length</strong>
+              <span>Short Form</span>
+            </div>
+          </div>
+          <div class="back-link">
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="commentary-card" style="margin-top: 2rem;">
+        <div>
+          <video class="commentary-video" controls autoplay muted playsinline>
+            <source src="come.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="commentary-content">
+          <div class="publication-logo">Commentary Extended</div>
+          <h1 class="commentary-title">Final Match Highlights</h1>
+          <p class="commentary-excerpt">A third commentary piece featuring final match highlights and closing analysis from the broadcast.</p>
+          <div class="commentary-meta">
+            <div class="commentary-meta-item">
+              <strong>Format</strong>
+              <span>Highlights</span>
+            </div>
+            <div class="commentary-meta-item">
+              <strong>Length</strong>
+              <span>Short Form</span>
+            </div>
+          </div>
+          <div class="back-link">
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="commentary-card" style="margin-top: 2rem;">
+        <div>
+          <video class="commentary-video" controls autoplay muted playsinline>
+            <source src="alc2.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="commentary-content">
+          <div class="publication-logo">Alternate Commentary</div>
+          <h1 class="commentary-title">Bonus Match Analysis</h1>
+          <p class="commentary-excerpt">An additional commentary piece for the same page, offering another perspective on the game.</p>
+          <div class="commentary-meta">
+            <div class="commentary-meta-item">
+              <strong>Format</strong>
+              <span>Video Commentary</span>
+            </div>
+            <div class="commentary-meta-item">
+              <strong>Length</strong>
+              <span>Extended</span>
+            </div>
+          </div>
+          <div class="back-link">
+            <a href="index.html" class="btn btn-outline">Back to Home</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer bg-dark">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:1rem 0;">
+        <div>&copy; <strong>D.OTIENO</strong></div>
+        <div>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

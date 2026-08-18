@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Media Management | D.OTIENO</title>
+  <meta name="description" content="Social media management portfolio - sports content and engagement strategies.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .media-hero {
+      background: linear-gradient(135deg, var(--color-accent) 0%, #6a1630 100%);
+      color: white;
+      padding: 4rem 0;
+      text-align: center;
+    }
+    
+    .media-hero h1 {
+      color: white;
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    
+    .media-hero p {
+      font-size: 1.2rem;
+      opacity: 0.95;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    
+    .articles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    
+    .article-card {
+      background: white;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 1.5rem;
+      transition: all var(--transition-medium);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .article-card:hover {
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-8px);
+      border-color: var(--color-accent);
+    }
+    
+    .article-number {
+      display: inline-block;
+      background: var(--color-accent);
+      color: white;
+      padding: 0.5rem 0.75rem;
+      border-radius: 4px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      width: fit-content;
+    }
+    
+    .article-card h3 {
+      color: var(--color-accent);
+      margin-bottom: 1rem;
+      font-size: 1.1rem;
+      line-height: 1.4;
+      flex-grow: 1;
+    }
+    
+    .article-card a {
+      display: inline-flex;
+      align-items: center;
+      color: var(--color-accent);
+      font-weight: 600;
+      text-decoration: none;
+      transition: all var(--transition-fast);
+      margin-top: auto;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border-color);
+    }
+    
+    .article-card a:hover {
+      gap: 0.5rem;
+      color: var(--color-accent-hover);
+    }
+    
+    .article-card a::after {
+      content: '→';
+      margin-left: 0.5rem;
+      transition: transform var(--transition-fast);
+    }
+    
+    .article-card a:hover::after {
+      transform: translateX(4px);
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      color: var(--color-accent);
+      font-weight: 600;
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: all var(--transition-fast);
+    }
+
+    .back-link:hover {
+      gap: 0.5rem;
+    }
+
+    .back-link::before {
+      content: '←';
+      margin-right: 0.5rem;
+      transition: transform var(--transition-fast);
+    }
+
+    .back-link:hover::before {
+      transform: translateX(-4px);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">D.<span>OTIENO</span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html#about">About</a>
+        <a href="index.html#portfolio">Portfolio</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="media-hero">
+    <div class="container">
+      <a href="index.html#portfolio" class="back-link" style="color: white; margin-bottom: 2rem;"></a>
+      <h1>Social Media Management</h1>
+      <p>Managing sports content and digital engagement across multiple platforms. Curated articles and trending stories I've shared with my community.</p>
+    </div>
+  </section>
+
+  <!-- Articles Section -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="articles-grid">
+        <!-- Article 1 -->
+        <div class="article-card fade-in">
+          <span class="article-number">01</span>
+          <h3>Chess Players Showcase Skills at National Championship Program</h3>
+          <a href="https://citizen.digital/article/chess-players-showcase-skills-at-national-championship-program-n388399" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 2 -->
+        <div class="article-card fade-in" style="transition-delay: 0.1s">
+          <span class="article-number">02</span>
+          <h3>Owalo Sets One Million Member Target in Gor Mahia Drive for Financial Independence</h3>
+          <a href="https://citizen.digital/article/owalo-sets-one-million-member-target-in-gor-mahia-drive-for-financial-independence-n388247" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 3 -->
+        <div class="article-card fade-in" style="transition-delay: 0.2s">
+          <span class="article-number">03</span>
+          <h3>Ghost Mulee Backs Odemba After Harambee Starlets WAFCON Struggles</h3>
+          <a href="https://citizen.digital/article/ghost-mulee-backs-odemba-after-harambee-starlets-wafcon-struggles-n388181" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 4 -->
+        <div class="article-card fade-in" style="transition-delay: 0.3s">
+          <span class="article-number">04</span>
+          <h3>Leopards New Signing Lwanga Rallies Fans to Believe Ahead of New Season</h3>
+          <a href="https://citizen.digital/article/leopards-new-signing-lwanga-rallies-fans-to-believe-ahead-of-new-season-n388118" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 5 -->
+        <div class="article-card fade-in" style="transition-delay: 0.4s">
+          <span class="article-number">05</span>
+          <h3>Starlets Captain Mwanahalima Shields Odemba After WAFCON Collapse</h3>
+          <a href="https://citizen.digital/article/starlets-captain-mwanahalima-shields-odemba-after-wafcon-collapse-n387889" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 6 -->
+        <div class="article-card fade-in" style="transition-delay: 0.5s">
+          <span class="article-number">06</span>
+          <h3>New KCB Assistant Coach Peter Okidi Vows to Deliver Titles</h3>
+          <a href="https://citizen.digital/article/new-kcb-assistant-coach-peter-okidi-vows-to-deliver-titles-n387829" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 7 -->
+        <div class="article-card fade-in" style="transition-delay: 0.6s">
+          <span class="article-number">07</span>
+          <h3>Better Salaries Will Transform Kenyan Football - Dennis Oliech</h3>
+          <a href="https://citizen.digital/article/better-salaries-will-transform-kenyan-football-dennis-oliech-n387749" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 8 -->
+        <div class="article-card fade-in" style="transition-delay: 0.7s">
+          <span class="article-number">08</span>
+          <h3>Cricket Kenya Boss Gohil Makes Pitch for Increased Support</h3>
+          <a href="https://citizen.digital/article/cricket-kenya-boss-gohil-makes-pitch-for-increased-support-n387702" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 9 -->
+        <div class="article-card fade-in" style="transition-delay: 0.8s">
+          <span class="article-number">09</span>
+          <h3>Kenya Bounce Back to Win Second T20 Series Tie</h3>
+          <a href="https://citizen.digital/article/kenya-bounce-back-to-win-second-t201-series-tie-n387575" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 10 -->
+        <div class="article-card fade-in" style="transition-delay: 0.9s">
+          <span class="article-number">10</span>
+          <h3>Rival Factions Battle for Control of Kenyan Tchoukball Federation</h3>
+          <a href="https://citizen.digital/article/rival-factions-battle-for-control-of-kenyan-tchoukball-federation-n387568" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 11 -->
+        <div class="article-card fade-in" style="transition-delay: 1s">
+          <span class="article-number">11</span>
+          <h3>David Polepole Vows to Rediscover Scoring Touch at Kariobangi Sharks</h3>
+          <a href="https://citizen.digital/article/david-polepole-vows-to-rediscover-scoring-touch-at-kariobangi-sharks-n387496" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 12 -->
+        <div class="article-card fade-in" style="transition-delay: 1.1s">
+          <span class="article-number">12</span>
+          <h3>Selebwa Targets Premier League Promotion as New MOFA Boss</h3>
+          <a href="https://citizen.digital/article/selebwa-targets-premier-league-promotion-as-new-mofa-boss-n387486" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 13 -->
+        <div class="article-card fade-in" style="transition-delay: 1.2s">
+          <span class="article-number">13</span>
+          <h3>Leopards CEO Namai Backs Club to Shed Nearly Men Tag</h3>
+          <a href="https://citizen.digital/article/leopards-ceo-namai-backs-club-to-shed-nearly-men-tag-n387371" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 14 -->
+        <div class="article-card fade-in" style="transition-delay: 1.3s">
+          <span class="article-number">14</span>
+          <h3>Chema Down Prisons, GSU Corner KPA in Exciting Ties</h3>
+          <a href="https://citizen.digital/article/chema-down-prisons-gsu-corner-kpa-in-exciting-ties-n387121" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 15 -->
+        <div class="article-card fade-in" style="transition-delay: 1.4s">
+          <span class="article-number">15</span>
+          <h3>Mathare United CEO Obure Eyes Major Revival After Relegation Escape</h3>
+          <a href="https://citizen.digital/article/mathare-united-ceo-obure-eyes-major-revival-after-relegation-escape-n387009" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 16 -->
+        <div class="article-card fade-in" style="transition-delay: 1.5s">
+          <span class="article-number">16</span>
+          <h3>Monday Tips: Nairobi United to Gun for KPL Glory After Impressive Debut</h3>
+          <a href="https://citizen.digital/article/monday-tips-nairobi-united-to-gun-for-kpl-glory-after-impressive-debut-n386848" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 17 -->
+        <div class="article-card fade-in" style="transition-delay: 1.6s">
+          <span class="article-number">17</span>
+          <h3>Young Swimmers Shine in Championship Showdown</h3>
+          <a href="https://citizen.digital/article/young-swimmers-shine-in-championship-showdown-n384567" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 18 -->
+        <div class="article-card fade-in" style="transition-delay: 1.7s">
+          <span class="article-number">18</span>
+          <h3>Pipeline Down Bankers in Tight Contest</h3>
+          <a href="https://citizen.digital/article/pipeline-down-bankers-in-tight-contest-n384569" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 19 -->
+        <div class="article-card fade-in" style="transition-delay: 1.8s">
+          <span class="article-number">19</span>
+          <h3>Arati Vows to Back Shabana's Push for Continental Football</h3>
+          <a href="https://citizen.digital/article/arati-vows-to-back-shabanas-push-for-continental-football-n385812" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 20 -->
+        <div class="article-card fade-in" style="transition-delay: 1.9s">
+          <span class="article-number">20</span>
+          <h3>Gusii Stadium to be Ready by Mid-2027</h3>
+          <a href="https://citizen.digital/article/gusii-stadium-to-be-ready-by-mid-2027-n385833" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 21 -->
+        <div class="article-card fade-in" style="transition-delay: 2s">
+          <span class="article-number">21</span>
+          <h3>Fathi Tips Ambitious Shabana to Challenge for Kenya Premier League Title</h3>
+          <a href="https://citizen.digital/article/fathi-tips-ambitious-shabana-to-challenge-for-kenya-premier-league-title-n386005" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 22 -->
+        <div class="article-card fade-in" style="transition-delay: 2.1s">
+          <span class="article-number">22</span>
+          <h3>Why Spiro Kenya Partnered with Champs Gor Mahia</h3>
+          <a href="https://citizen.digital/article/why-spiro-kenya-partnered-with-champs-gor-mahia-n386447" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 23 -->
+        <div class="article-card fade-in" style="transition-delay: 2.2s">
+          <span class="article-number">23</span>
+          <h3>Featured Sports Story</h3>
+          <a href="https://citizendigital.page.link/xADp" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 24 -->
+        <div class="article-card fade-in" style="transition-delay: 2.3s">
+          <span class="article-number">24</span>
+          <h3>Sports Update</h3>
+          <a href="https://citizendigital.page.link/oH8U" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 25 -->
+        <div class="article-card fade-in" style="transition-delay: 2.4s">
+          <span class="article-number">25</span>
+          <h3>Latest Sports News</h3>
+          <a href="https://citizendigital.page.link/hxbG" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 26 -->
+        <div class="article-card fade-in" style="transition-delay: 2.5s">
+          <span class="article-number">26</span>
+          <h3>Sports Coverage</h3>
+          <a href="https://citizendigital.page.link/KXsB" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 27 -->
+        <div class="article-card fade-in" style="transition-delay: 2.6s">
+          <span class="article-number">27</span>
+          <h3>Breaking Sports</h3>
+          <a href="https://citizendigital.page.link/orUF" target="_blank">Read Article</a>
+        </div>
+
+        <!-- Article 28 -->
+        <div class="article-card fade-in" style="transition-delay: 2.7s">
+          <span class="article-number">28</span>
+          <h3>Sports Highlights</h3>
+          <a href="https://citizendigital.page.link/gvrx" target="_blank">Read Article</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <div class="footer-logo logo">D.<span>Otieno</span></div>
+          <p class="footer-text">Committed to ethical, impactful, and independent journalism.</p>
+        </div>
+        
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html#about">About Me</a>
+            <a href="index.html#portfolio">Portfolio</a>
+            <a href="index.html#experience">Resume</a>
+            <a href="index.html#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 D. OTIENO. All rights reserved.</p>
+        <p>Designed with integrity.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
